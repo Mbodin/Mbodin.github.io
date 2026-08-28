@@ -15,11 +15,11 @@ end
 
 description
 en
-	I am a member of the <a href = "https://team.inria.fr/spades/"><span class = "name">Spades</span></a> team, in <span class = "town">Grenoble</span>, at <a href = "https://www.inria.fr/en"><span class = "name">Inria</span></a>.
+	I am a member of the <a href = "https://gallinette.gitlabpages.inria.fr/website/"><span class = "name">Gallinette</span></a> team, in <span class = "town">Nantes</span>, at <a href = "https://www.inria.fr/en"><span class = "name">Inria</span></a>.
 eo
-	Mi estas skipano de <a href = "https://team.inria.fr/spades/"><span class = "name">Spades</span></a>, en <span class = "town">Grenoblo</span>, ĉe <a href = "https://www.inria.fr/"><span class = "name">Inria</span></a>.
+	Mi estas skipano de <a href = "https://gallinette.gitlabpages.inria.fr/website/"><span class = "name">Gallinette</span></a>, en <span class = "town">Nanto</span>, ĉe <a href = "https://www.inria.fr/"><span class = "name">Inria</span></a>.
 fr
-	Je suis membre de l’équipe <a href = "https://team.inria.fr/spades/"><span class = "name">Spades</span></a>, à <span class = "town">Grenoble</span>, à l’<a href = "https://www.inria.fr/"><span class = "name">Inria</span></a>.
+	Je suis membre de l’équipe <a href = "https://gallinette.gitlabpages.inria.fr/website/"><span class = "name">Gallinette</span></a>, à <span class = "town">Nantes</span>, à l’<a href = "https://www.inria.fr/"><span class = "name">Inria</span></a>.
 end
 
 description
@@ -32,6 +32,21 @@ eo
 fr
 	Je travaille actuellement avec l’<a href = "https://irem.univ-grenoble-alpes.fr/"><span class = "name">IREMI</span></a> dans le cadre du projet <a href = "https://www.inria.fr/fr/liberabaci"></span class = "name">LiberAbaci</span></a>.
 	Le projet consiste à comprendre comment concevoir des cours de mathématiques incluant des TPs <a href = "https://rocq-prover.org/"><span class = "name">Coq/Rocq</span>, en partenariat avec des professeurs de mathématiques, le tout dans un cursus mathématique (et non informatique).
+end
+
+description
+en
+	I'm also interested in digital commons, in particular <a href = "https://wiki.openstreetmap.org/wiki/Main_Page"><span class = "name">OpenStreetMap</span></a>.
+	Such projects works differently from the usual specification followed an implementation, and could thus seem a poor target for formal methods.
+	I would like to understand how to use formal methods on such project nevertheless, and in a way that makes sense for their respective communities.
+eo
+	Mi ankaŭ interesiĝas pri ciferaj komunaj bonoj, specife <a href = "https://wiki.openstreetmap.org/wiki/Eo:Main_Page"><span class = "name">OpenStreetMap</span></a>.
+	Tiaj projektoj funkcias malsame ol la kutima specifo kaj ties enkodiĝo, kaj tial povas ŝajni malĝustan celon por formalajn metodojn.
+	Mi ŝatus kompreni kial apliki formalajn metodojn al tiaj projektoj, tiamaniere kiu taŭgus por ties komunumoj.
+fr
+	Je m'intéresse aussi aux communs numériques, en particulier <a href = "https://wiki.openstreetmap.org/wiki/FR:Page_principale"><span class = "name">OpenStreetMap</span></a>.
+	Ces projets ont la particularité d'avoir un fonctionnement très différent d'une spécification suivie d'une implémentation et pourraient donc sembler peu propices aux méthodes formelles.
+	J'aimerais comprendre comment appliquer les méthodes formelles sur ces projets d'une manière qui a du sens pour leurs communautés.
 end
 
 #description

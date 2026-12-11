@@ -680,6 +680,28 @@ end
 
 article
 conference
+PAT
+conferenceLong
+Proof Assistant for Teaching
+year
+2026
+name
+Exploring the relationships between textual and visual registers in a proof assistant
+author
+ebeffara
+author
+mbodin
+link
+en
+	<a href = "https://pat2026.irif.fr/slides/pat26-beffara.pdf">Slides</a>
+eo
+	<a href = "https://pat2026.irif.fr/slides/pat26-beffara.pdf">Diapozitivoj</a>
+fr
+	<a href = "https://pat2026.irif.fr/slides/pat26-beffara.pdf">Présentation</a>
+end
+
+article
+conference
 JFLA
 conferenceLong
 Journées Francophones des Langages Applicatifs

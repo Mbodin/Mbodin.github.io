@@ -139,11 +139,11 @@ specdescription
 en
 	<dl class = "tableDescription">
 		<dt>Current position</dt>
-		<dd>Researcher at <a href = "https://www.inria.fr/en"><span class = "name">Inria</span></a>, in <span class = "town">Grenoble</span>.</dd>
+		<dd>Researcher at <a href = "https://www.inria.fr/en"><span class = "name">Inria</span></a>, in <span class = "town">Nantes</span>.</dd>
 		<dt>Team</dt>
-		<dd><a href = "https://team.inria.fr/spades/">Spades</a></dd>
+		<dd><a href = "https://team.inria.fr/spades/">Gallinette</a></dd>
 		<dt>Professionnal address</dt>
-		<dd>Bureau B111, 655 avenue de l’Europe, 38 330 Montbonnot-Saint-Martin, France</dd>
+		<dd>Bâtiment 11, LS2N, 2 Chemin de la Houssinière, 44300 Nantes, France</dd>
 		<dt>CV</dt>
 		<dd><a href = "rimedoj/cv_en.pdf" rel = "nofollow">Available there</a></dd>
 		<dt>Public keys</dt>
@@ -170,11 +170,11 @@ en
 eo
 	<dl class = "tableDescription">
 		<dt>Nuna posteno</dt>
-		<dd>Esploradisto ĉe <a href = "https://inria.fr"><span class = "name">Inria</span></a>, en <span class = "town">Grenoble</span>.</dd>
+		<dd>Esploradisto ĉe <a href = "https://inria.fr"><span class = "name">Inria</span></a>, en <span class = "town">Nantes</span>.</dd>
 		<dt>Skipo</dt>
-		<dd><a href = "https://team.inria.fr/spades/">Spades</a></dd>
+		<dd><a href = "https://team.inria.fr/spades/">Gallinette</a></dd>
 		<dt>Laboradreso</dt>
-		<dd>Bureau B111, 655 avenue de l’Europe, 38 330 Montbonnot-Saint-Martin, Francio</dd>
+		<dd>Bâtiment 11, LS2N, 2 Chemin de la Houssinière, 44300 Nantes, France</dd>
 		<dt>Vivresumo</dt>
 		<dd><a href = "rimedoj/cv_eo.pdf" rel = "nofollow">Havebla tie ĉi</a></dd>
 		<dt>Publikaj ŝlosiloj</dt>
@@ -201,11 +201,11 @@ eo
 fr
 	<dl class = "tableDescription">
 		<dt>Position actuelle</dt>
-		<dd>Chargé de recherche à l’<a href = "https://www.inria.fr/fr"><span class = "name">Inria</span></a>, à <span class = "town">Grenoble</span>.</dd>
+		<dd>Chargé de recherche à l’<a href = "https://www.inria.fr/fr"><span class = "name">Inria</span></a>, à <span class = "town">Nantes</span>.</dd>
 		<dt>Équipe</dt>
-		<dd><a href = "https://team.inria.fr/spades/">Spades</a></dd>
+		<dd><a href = "https://team.inria.fr/spades/">Gallinette</a></dd>
 		<dt>Adresse professionnelle</dt>
-		<dd>Bureau B111, 655 avenue de l’Europe, 38 330 Montbonnot-Saint-Martin</dd>
+		<dd>Bâtiment 11, LS2N, 2 Chemin de la Houssinière, 44300 Nantes, France</dd>
 		<dt>CV</dt>
 		<dd><a href = "rimedoj/cv_fr.pdf" rel = "nofollow">Disponible ici</a></dd>
 		<dt>Clefs publiques</dt>
